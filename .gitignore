@@ -1,0 +1,22 @@
+File cache và bytecode do Python tự sinh ra
+
+pycache/
+*.py[cod]
+*$py.class
+
+Môi trường ảo (Virtual Environment)
+
+venv/
+.venv/
+env/
+
+Cấu hình cá nhân của trình soạn thảo (VS Code, PyCharm)
+
+.vscode/
+.idea/
+
+File hệ thống rác trên Windows và macOS
+
+Thumbs.db
+Desktop.ini
+.DS_Store
